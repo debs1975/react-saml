@@ -1,0 +1,29 @@
+{
+  "attributes": {
+    "email": {
+      "saml_claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress",
+      "azure_attribute": "user.mail",
+      "application_field": "email"
+    },
+    "displayName": {
+      "saml_claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name",
+      "azure_attribute": "user.displayname",
+      "application_field": "name"
+    },
+    "firstName": {
+      "saml_claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname",
+      "azure_attribute": "user.givenname",
+      "application_field": "firstName"
+    },
+    "lastName": {
+      "saml_claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname",
+      "azure_attribute": "user.surname",
+      "application_field": "lastName"
+    },
+    "userId": {
+      "saml_claim": "http://schemas.microsoft.com/identity/claims/objectidentifier",
+      "azure_attribute": "user.objectid",
+      "application_field": "userId"
+    }
+  }
+}

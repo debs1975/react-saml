@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-25T16:17:46Z",
+    "environment": "",
+    "tenantId": ""
+  },
+  "enterpriseApplication": {
+    "displayName": "astra-saml-app-dev",
+    "applicationId": "13586c4b-f7f0-4acc-a702-74c7e8381751",
+    "objectId": "ea252933-02c6-45f3-8ab8-981f246d02d6",
+    "servicePrincipalId": "c27a7f2e-acb6-4856-93b4-6bd8e1f88824",
+    "createdAt": "2025-11-25T16:17:00Z",
+    "lastModified": "2025-11-25T16:17:00Z"
+  },
+  "samlConfiguration": {
+    "entityId": "https://localhost:8000/saml/metadata",
+    "acsUrl": "https://localhost:8000/saml/acs",
+    "logoutUrl": "https://localhost:8000/saml/logout",
+    "signOnUrl": "https://localhost:5173",
+    "configuredAt": "2025-11-25T16:17:37Z"
+  },
+  "claims": {
+    "nameId": {
+      "format": "",
+      "sourceAttribute": ""
+    },
+    "additionalClaims": []
+  },
+  "certificates": {
+    "signing": {
+      "thumbprint": "",
+      "expiryDate": "",
+      "path": ""
+    },
+    "idp": {
+      "thumbprint": "",
+      "downloadedAt": "",
+      "path": ""
+    }
+  },
+  "deploymentHistory": [
+    {
+      "timestamp": "2025-11-25T16:17:00Z",
+      "action": "create_enterprise_app",
+      "appId": "018b4d6a-8933-4296-b629-60f568fd20a1",
+      "status": "success"
+    },
+    {
+      "timestamp": "2025-11-25T16:17:37Z",
+      "action": "configure_saml",
+      "entityId": "api://018b4d6a-8933-4296-b629-60f568fd20a1",
+      "status": "success"
+    },
+    {
+      "timestamp": "2025-11-25T16:17:46Z",
+      "action": "update_backend_env",
+      "status": "success",
+      "details": "Synced config to backend/.env for development environment"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Configuration files with sensitive data
+config/config.env
+
+# Downloaded certificates
+certificates/*.cer
+certificates/*.pem
+certificates/*.crt
+!certificates/README.md
+
+# Azure CLI artifacts
+.azure/
+
+# Backup files
+*.bak
+*~
+config/.bak/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Screenshot placeholders can be committed, but not actual sensitive screenshots
+screenshots/*.png
+screenshots/*.jpg
+!screenshots/.gitkeep

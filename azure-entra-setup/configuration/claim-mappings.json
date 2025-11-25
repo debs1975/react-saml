@@ -1,0 +1,38 @@
+{
+  "claims": [
+    {
+      "claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress",
+      "source": "user.mail",
+      "description": "User's email address",
+      "required": true
+    },
+    {
+      "claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name",
+      "source": "user.displayname",
+      "description": "User's display name",
+      "required": true
+    },
+    {
+      "claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname",
+      "source": "user.givenname",
+      "description": "User's first name",
+      "required": false
+    },
+    {
+      "claim": "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname",
+      "source": "user.surname",
+      "description": "User's last name",
+      "required": false
+    },
+    {
+      "claim": "http://schemas.microsoft.com/identity/claims/objectidentifier",
+      "source": "user.objectid",
+      "description": "User's object ID in Azure AD",
+      "required": false
+    }
+  ],
+  "nameId": {
+    "format": "emailAddress",
+    "source": "user.mail"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "sp": {
+    "entityId": "http://localhost:8000/saml/metadata",
+    "assertionConsumerServiceUrl": "http://localhost:8000/saml/acs",
+    "singleLogoutServiceUrl": "http://localhost:8000/saml/logout"
+  },
+  "idp": {
+    "name": "Azure Entra ID",
+    "entityId": "https://sts.windows.net/<TENANT_ID>/",
+    "singleSignOnServiceUrl": "https://login.microsoftonline.com/<TENANT_ID>/saml2",
+    "singleLogoutServiceUrl": "https://login.microsoftonline.com/<TENANT_ID>/saml2"
+  },
+  "notes": {
+    "tenant_id": "Replace <TENANT_ID> with your actual Azure tenant ID",
+    "production": "For production, update URLs to use https:// and your actual domain"
+  }
+}
